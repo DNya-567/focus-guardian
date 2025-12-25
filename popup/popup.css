@@ -1,0 +1,90 @@
+/* =========================
+   POPUP BASE
+========================= */
+body {
+  width: 220px;
+  padding: 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #021526;
+  color: #E2E2B6;
+  text-align: center;
+}
+
+/* =========================
+   TITLE
+========================= */
+h3 {
+  margin: 4px 0 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #E2E2B6;
+}
+
+/* =========================
+   PROGRESS RING
+========================= */
+sl-progress-ring {
+  margin: 12px auto;
+  --track-width: 6px;
+  --indicator-width: 6px;
+  --track-color: #03346E;
+  --indicator-color: #6EACDA;
+}
+
+/* =========================
+   TIMER TEXT
+========================= */
+#time {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 8px;
+  color: #E2E2B6;
+}
+
+/* =========================
+   BUTTONS (BASE)
+========================= */
+button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+
+/* =========================
+   PRIMARY ACTION
+========================= */
+#startBtn,
+#stopBtn {
+  background: #6EACDA;
+  color: #021526;
+}
+
+#startBtn:hover,
+#stopBtn:hover {
+  background: #8BC1E8;
+}
+
+/* =========================
+   DASHBOARD BUTTON
+========================= */
+#dashboardBtn {
+  background: #03346E;
+  color: #E2E2B6;
+}
+
+#dashboardBtn:hover {
+  background: #0A4FA3;
+}
+
+/* =========================
+   SUBTLE EFFECT
+========================= */
+button:active {
+  transform: scale(0.97);
+}

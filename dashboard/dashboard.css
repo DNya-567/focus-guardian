@@ -1,0 +1,228 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f9fafb;
+  color: #111827;
+}
+
+/* =========================
+   DARK MODE BASE
+========================= */
+body.dark {
+  background: #1E3F54;
+  color: #E6EDF3;
+}
+
+
+/* =========================
+   HEADINGS
+========================= */
+h1 {
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+body.dark h1,
+body.dark h3 {
+  color: #e5e7eb;
+}
+
+/* =========================
+   CARDS (KEY FIX)
+========================= */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+body.dark .card {
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.05),
+    rgba(255,255,255,0.02)
+  );
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow:
+    0 10px 28px rgba(0,0,0,0.45),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+.card h3 {
+  margin: 0;
+  font-size: 15px;
+  color: #374151;
+}
+
+body.dark .card h3 {
+  color: #e5e7eb;
+}
+
+.card p {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 6px 0 0;
+}
+
+/* =========================
+   STATS GRID
+========================= */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stats .card {
+  text-align: center;
+}
+
+/* =========================
+   CHARTS (MINIMAL MODE)
+========================= */
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+canvas {
+  max-height: 160px !important;
+}
+
+/* =========================
+   USAGE LIST
+========================= */
+.usage-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.usage-row:not(:last-child) {
+  border-bottom: 1px dashed rgba(0,0,0,0.08);
+}
+
+body.dark .usage-row:not(:last-child) {
+  border-color: rgba(255,255,255,0.1);
+}
+
+.domain {
+  color: inherit;
+}
+
+.time {
+  color: #6b7280;
+}
+
+body.dark .time {
+  color: #9ca3af;
+}
+
+/* =========================
+   HEADER / OVERVIEW
+========================= */
+.overview-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Status */
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ef4444;
+}
+
+.status.active .status-dot {
+  background: #22c55e;
+}
+
+/* Score */
+.score {
+  text-align: right;
+}
+
+.score-number {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.score-label {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+body.dark button {
+  background: #3A8FB7; /* teal-blue accent */
+  color: #E6EDF3;
+}
+
+body.dark button:hover {
+  background: #56A3C7;
+  color: #ffffff;
+}
+
+
+.refresh-btn {
+  margin: 12px 0;
+}
+
+.data-actions {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.danger {
+  background: #ef4444;
+}
+
+/* =========================
+   WHITELIST
+========================= */
+.whitelist-add {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.whitelist-add input {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+body.dark .whitelist-add input {
+  background: #020617;
+  color: #e5e7eb;
+  border-color: rgba(255,255,255,0.15);
+}

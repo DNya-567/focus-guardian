@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Focus Guardian Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+
+<section class="overview">
+  <div class="card overview-card">
+    <div class="status">
+      <span class="status-dot"></span>
+      <span id="focusStatus">Focus inactive</span>
+    </div>
+
+    <div class="score">
+      <div class="score-number" id="focusScore">--</div>
+      <div class="score-label">Focus Score</div>
+    </div>
+  </div>
+</section>
+
+
+
+<body>
+  <h1>Focus Guardian</h1>
+
+  <!-- Theme Toggle -->
+  <div class="theme-toggle">
+    <label>
+      <input type="checkbox" id="themeToggle" />
+      🌙 Dark mode
+    </label>
+  </div>
+
+  <!-- Manual Refresh -->
+  <button id="refreshDataBtn" class="refresh-btn">
+    🔄 Refresh Data
+  </button>
+<div class="data-actions">
+  <button id="exportDataBtn">⬇ Export Data (CSV)</button>
+  <button id="resetDataBtn" class="danger">🗑 Reset Data</button>
+</div>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="card">
+      <h3>🔥 Streak</h3>
+      <p id="streak">0 days</p>
+    </div>
+
+    <div class="card">
+      <h3>⏱ Total Focus</h3>
+      <p id="totalFocus">0 mins</p>
+    </div>
+
+    <div class="card">
+      <h3>📅 Today</h3>
+      <p id="todayFocus">0 mins</p>
+    </div>
+
+    <div class="card">
+      <h3>📊 Sessions</h3>
+      <p id="totalSessions">0</p>
+    </div>
+  </section>
+
+  <!-- Charts -->
+  <section class="charts">
+    <div class="card">
+      <h3>📅 Daily Focus</h3>
+      <canvas id="dailyFocusChart"></canvas>
+    </div>
+
+    <div class="card">
+      <h3>📊 Site Usage</h3>
+      <canvas id="siteUsageChart"></canvas>
+    </div>
+  </section>
+
+  <!-- Usage Lists -->
+  <section class="charts">
+    <div class="card">
+      <h3>🌐 All Site Usage</h3>
+      <div id="siteUsageList"></div>
+    </div>
+
+    <div class="card">
+      <h3>⚠️ Focus Distractions</h3>
+      <div id="focusUsageList"></div>
+    </div>
+  </section>
+
+  <!-- Whitelist -->
+  <section class="charts">
+    <div class="card">
+      <h3>✅ Allowed During Focus</h3>
+
+      <div class="whitelist-add">
+        <input
+          type="text"
+          id="whitelistInput"
+          placeholder="example.com"
+        />
+        <button id="addWhitelistBtn">Add</button>
+      </div>
+
+      <div id="whitelistList"></div>
+    </div>
+  </section>
+
+  <!-- Scripts -->
+  <script src="../libs/chart.min.js"></script>
+<script src="dashboard.js"></script>
+
+
+  
+</body>
+</html>
